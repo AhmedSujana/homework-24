@@ -7,7 +7,7 @@ function App() {
   return (
           <>
            <Button className={"bg-amber-300"} btnText={"Don't Click"}/>
-           <Button btnText={"Click"}/>
+           <Button className={"bg-red-300"} btnText={"Click"}/>
            <Button btnText={"Hide"}/>
           </>
   )
